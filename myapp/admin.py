@@ -3,7 +3,7 @@ from .models import  *
 
 # Register your models here.
 
-
-@admin.register(ContactMessage)
-class ContactMessageAdmin(admin.ModelAdmin):
-    list_display = ('name', 'email', 'submitted_at')
+class Contactadmin(admin.ModelAdmin):
+    list_display =['name','email','submitted_at']
+    
+admin.site.register(Contact,Contactadmin)
